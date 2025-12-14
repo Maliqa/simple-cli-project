@@ -10,3 +10,7 @@ A beginner-friendly Python CLI application to manage simple tasks.
 ## How to Run
 ```bash
 python app.py
+
+
+## Project Page
+https://roadmap.sh/projects/task-tracker
